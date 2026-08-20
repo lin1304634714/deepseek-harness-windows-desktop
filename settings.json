@@ -1,0 +1,5 @@
+{
+  "workspace": "..",
+  "port": 3080,
+  "openMode": "app"
+}

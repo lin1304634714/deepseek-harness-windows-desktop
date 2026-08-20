@@ -1,0 +1,16 @@
+{
+  "name": "deepseek-harness-desktop-launcher",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Windows desktop launcher for DeepSeek Harness",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lin1304634714/deepseek-harness-windows-desktop.git"
+  },
+  "homepage": "https://github.com/lin1304634714/deepseek-harness-windows-desktop#readme",
+  "packageManager": "pnpm@11.22.0",
+  "dependencies": {
+    "@deepseek-ai/dsh": "0.1.0-rc.8"
+  }
+}
